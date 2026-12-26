@@ -101,7 +101,7 @@ To provide an accessible, affordable and hardware-independent assistive communic
 
 ## Author
 
-**Saidivya**
+**Sri Sai Divya R**
 
 GitHub: [Saidivya08]
 
