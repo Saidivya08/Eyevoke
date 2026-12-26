@@ -79,7 +79,7 @@ cd Eyevoke
 Install the required libraries using Python 3.10:
 
 ```bash
-pip install opencv-python mediapipe==0.10.21 numpy pyttsx3 flask flask-cors
+pip install -r requirements.txt
 ```
 
 Start the backend server:
