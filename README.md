@@ -99,13 +99,12 @@ Eyevoke is designed to support individuals with limited motor control and commun
 
 To provide an accessible, affordable and hardware-independent assistive communication interface that promotes independent communication.
 
-## Repository Maintainer
+## Author
 
 **Saidivya**
 
-GitHub: [Saidivya08](https://github.com/Saidivya08)
+GitHub: [Saidivya08]
 
-Developed as an academic team project.
 
 ---
 
