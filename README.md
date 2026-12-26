@@ -103,7 +103,8 @@ To provide an accessible, affordable and hardware-independent assistive communic
 
 **Sri Sai Divya R**
 
-GitHub: [Saidivya08]
+GitHub: [Saidivya08](https://github.com/Saidivya08)
+
 
 
 ---
